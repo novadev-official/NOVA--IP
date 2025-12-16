@@ -17,7 +17,9 @@
 
 ## 🛠 Installation
 ```bash
-git clone https://github.com/YOUR_USERNAME/nova.git
+git clone https://github.com/
+NOVA DEVELOPMENTS/nova.git
 cd nova
 chmod +x installer.sh
 ./installer.sh
+
